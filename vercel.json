@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "app/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "regions": ["iad1"],
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "env": {
+    "KV_URL": "@kv-url",
+    "KV_REST_API_URL": "@kv-rest-api-url",
+    "KV_REST_API_TOKEN": "@kv-rest-api-token",
+    "KV_REST_API_READ_ONLY_TOKEN": "@kv-rest-api-read-only-token",
+    "NEXT_PUBLIC_APP_URL": "@next-public-app-url",
+    "PINATA_API_KEY": "@pinata-api-key",
+    "PINATA_SECRET_API_KEY": "@pinata-secret-api-key"
+  }
+}
+
